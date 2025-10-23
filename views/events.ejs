@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('partials/head') %>
+    <title>The Continental - Events</title>
+</head>
+<body class="min-h-screen bg-gray-950 font-body text-white">
+    <%- include('partials/navbar') %>
+
+    <!-- Hero Section -->
+    <section class="relative h-[40vh] flex items-center justify-center">
+        <div class="absolute inset-0 bg-gradient-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" 
+             alt="Events" 
+             class="absolute inset-0 w-full h-full object-cover">
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-display mb-6">Events & Venues</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto">Create unforgettable moments at our luxury venues</p>
+        </div>
+    </section>
+
+    <!-- Event Types Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-display text-center mb-16">Types of Events</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">💍</div>
+                    <h3 class="text-2xl font-display mb-4">Weddings</h3>
+                    <p class="mb-4">Celebrate your special day in our elegant venues, with customizable packages and expert event planning.</p>
+                    <a href="/contact" class="glass-button">Learn More</a>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">🎉</div>
+                    <h3 class="text-2xl font-display mb-4">Corporate Events</h3>
+                    <p class="mb-4">Host your next business meeting, conference, or team building event in our state-of-the-art facilities.</p>
+                    <a href="/contact" class="glass-button">Learn More</a>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">🎂</div>
+                    <h3 class="text-2xl font-display mb-4">Social Gatherings</h3>
+                    <p class="mb-4">From birthday parties to anniversary celebrations, create memorable moments with our event services.</p>
+                    <a href="/contact" class="glass-button">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Venues Section -->
+    <section class="py-20 px-4 bg-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-display text-center mb-16">Our Venues</h2>
+            
+            <!-- Jaipur Venue -->
+            <div class="glass-card p-8 mb-12">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-3xl font-display mb-4">Royal Courtyard</h3>
+                        <p class="text-gray-300 mb-4">The Royal Heritage, Jaipur</p>
+                        <p class="mb-6">Experience the grandeur of Rajasthan in our stunning courtyard venue. Perfect for traditional weddings and cultural events, featuring intricate architecture and lush gardens.</p>
+                        <div class="flex flex-wrap gap-4 mb-6">
+                            <span class="glass-tag">Capacity: 300</span>
+                            <span class="glass-tag">Outdoor Venue</span>
+                            <span class="glass-tag">Traditional Setting</span>
+                        </div>
+                        <a href="/hotels/royal-heritage" class="glass-button-primary">View Hotel</a>
+                    </div>
+                    <div class="relative h-64 md:h-96">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a90163b7988?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Royal Courtyard" 
+                             class="absolute inset-0 w-full h-full object-cover rounded-lg">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Osaka Venue -->
+            <div class="glass-card p-8 mb-12">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="order-2 md:order-1">
+                        <div class="relative h-64 md:h-96">
+                            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Bayview Ballroom" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-lg">
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2">
+                        <h3 class="text-3xl font-display mb-4">Bayview Ballroom</h3>
+                        <p class="text-gray-300 mb-4">Osaka Bayview Hotel</p>
+                        <p class="mb-6">Our elegant ballroom offers panoramic views of Osaka Bay, perfect for corporate events and formal gatherings. Features state-of-the-art AV equipment and customizable layouts.</p>
+                        <div class="flex flex-wrap gap-4 mb-6">
+                            <span class="glass-tag">Capacity: 500</span>
+                            <span class="glass-tag">Bay Views</span>
+                            <span class="glass-tag">Modern Facilities</span>
+                        </div>
+                        <a href="/hotels/osaka-bayview" class="glass-button-primary">View Hotel</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paris Venue -->
+            <div class="glass-card p-8 mb-12">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-3xl font-display mb-4">Grand Salon</h3>
+                        <p class="text-gray-300 mb-4">Château Lumière, Paris</p>
+                        <p class="mb-6">Step into our historic Grand Salon, featuring classic French architecture and modern amenities. Ideal for sophisticated weddings and high-profile events.</p>
+                        <div class="flex flex-wrap gap-4 mb-6">
+                            <span class="glass-tag">Capacity: 200</span>
+                            <span class="glass-tag">Historic Setting</span>
+                            <span class="glass-tag">Elegant Decor</span>
+                        </div>
+                        <a href="/hotels/chateau-lumiere" class="glass-button-primary">View Hotel</a>
+                    </div>
+                    <div class="relative h-64 md:h-96">
+                        <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Grand Salon" 
+                             class="absolute inset-0 w-full h-full object-cover rounded-lg">
+                    </div>
+                </div>
+            </div>
+
+            <!-- NYC Venue -->
+            <div class="glass-card p-8">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="order-2 md:order-1">
+                        <div class="relative h-64 md:h-96">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                                 alt="Sky Terrace" 
+                                 class="absolute inset-0 w-full h-full object-cover rounded-lg">
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2">
+                        <h3 class="text-3xl font-display mb-4">Sky Terrace</h3>
+                        <p class="text-gray-300 mb-4">The Manhattan Loft, NYC</p>
+                        <p class="mb-6">Our rooftop venue offers breathtaking views of the Manhattan skyline. Perfect for cocktail receptions, product launches, and exclusive parties.</p>
+                        <div class="flex flex-wrap gap-4 mb-6">
+                            <span class="glass-tag">Capacity: 150</span>
+                            <span class="glass-tag">Rooftop Venue</span>
+                            <span class="glass-tag">City Views</span>
+                        </div>
+                        <a href="/hotels/manhattan-loft" class="glass-button-primary">View Hotel</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Services Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-display text-center mb-16">Event Services</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">🎨</div>
+                    <h3 class="text-xl font-display mb-2">Event Planning</h3>
+                    <p>Professional event planners to handle every detail of your special occasion.</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">🍽️</div>
+                    <h3 class="text-xl font-display mb-2">Catering</h3>
+                    <p>Customizable menus featuring local and international cuisine.</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">🎵</div>
+                    <h3 class="text-xl font-display mb-2">Entertainment</h3>
+                    <p>Curated selection of performers and entertainment options.</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">📸</div>
+                    <h3 class="text-xl font-display mb-2">Photography</h3>
+                    <p>Professional photography and videography services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <%- include('partials/footer') %>
+</body>
+</html>

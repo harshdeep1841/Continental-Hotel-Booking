@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Hotels</title>
+    <link href="/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="col-md-2 d-md-block bg-light sidebar">
+                <div class="position-sticky">
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/admin/dashboard">Dashboard</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/admin/hotels">Hotels</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/admin/rooms">Rooms</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <main class="col-md-10 ms-sm-auto px-md-4">
+                <h1 class="mt-4">Manage Hotels</h1>
+                <a href="/admin/hotels/create" class="btn btn-primary mb-3">Add New Hotel</a>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Location</th>
+                            <th>Price</th>
+                            <th>Total Rooms</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% hotels.forEach(function(hotel) { %>
+                        <tr>
+                            <td><%= hotel.name %></td>
+                            <td><%= hotel.location %></td>
+                            <td>$<%= hotel.price %></td>
+                            <td><%= hotel.rooms.total %></td>
+                            <td>
+                                <a href="/admin/hotels/edit/<%= hotel._id %>" class="btn btn-sm btn-warning">Edit</a>
+                                <form action="/admin/hotels/delete/<%= hotel._id %>" method="POST" style="display:inline;">
+                                    <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure?')">Delete</button>
+                                </form>
+                            </td>
+                        </tr>
+                        <% }); %>
+                    </tbody>
+                </table>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

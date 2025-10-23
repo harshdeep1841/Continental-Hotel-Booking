@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('partials/head') %>
+    <title>500 - Server Error</title>
+</head>
+<body class="min-h-screen bg-gray-950 font-body text-white">
+    <%- include('partials/navbar') %>
+
+    <main class="flex items-center justify-center min-h-screen">
+        <div class="text-center max-w-2xl mx-auto p-8 bg-white/10 rounded-xl">
+            <h1 class="text-6xl font-display mb-4 text-red-500">500</h1>
+            <p class="text-xl mb-4">Server Error</p>
+            <% if (locals.error) { %>
+                <p class="text-white/80 mb-6"><%= error %></p>
+            <% } %>
+            <% if (locals.details) { %>
+                <details class="text-left text-sm text-white/70 mb-6 max-h-48 overflow-auto">
+                    <summary>Error Details</summary>
+                    <pre class="whitespace-pre-wrap break-words"><%= details %></pre>
+                </details>
+            <% } %>
+            <a href="/" class="inline-block bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg transition-colors">
+                Return Home
+            </a>
+        </div>
+    </main>
+
+    <%- include('partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('partials/head') %>
+    <title>The Continental - About Us</title>
+</head>
+<body class="min-h-screen bg-gray-950 font-body text-white">
+    <%- include('partials/navbar') %>
+
+    <!-- Hero Section -->
+    <section class="relative h-[40vh] flex items-center justify-center">
+        <div class="absolute inset-0 bg-gradient-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" 
+             alt="About Us" 
+             class="absolute inset-0 w-full h-full object-cover">
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-display mb-6">Our Story</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto">A legacy of luxury and exceptional hospitality</p>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="glass-card p-8 mb-16">
+                <h2 class="text-4xl font-display mb-8">Our History</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <p class="mb-6">Founded in 1995, The Continental began as a single boutique hotel in New York City. Our founder, John Anderson, envisioned a hotel chain that would redefine luxury hospitality by combining local culture with world-class service.</p>
+                        <p class="mb-6">Over the years, we've expanded our presence to four iconic locations around the world, each offering a unique experience while maintaining our commitment to excellence.</p>
+                        <p>Today, The Continental stands as a symbol of refined luxury, where every guest is treated to an unforgettable experience that blends local traditions with modern comforts.</p>
+                    </div>
+                    <div class="relative h-64 md:h-96">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="The Continental History" 
+                             class="absolute inset-0 w-full h-full object-cover rounded-lg">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Values Section -->
+            <div class="glass-card p-8 mb-16">
+                <h2 class="text-4xl font-display mb-8">Our Values</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🌟</div>
+                        <h3 class="text-2xl font-display mb-4">Excellence</h3>
+                        <p>We strive for perfection in every detail, from our service to our amenities, ensuring an exceptional experience for every guest.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🌍</div>
+                        <h3 class="text-2xl font-display mb-4">Cultural Heritage</h3>
+                        <p>We celebrate and preserve the unique cultural heritage of each location, offering guests an authentic experience.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🤝</div>
+                        <h3 class="text-2xl font-display mb-4">Sustainability</h3>
+                        <p>We are committed to sustainable practices and responsible tourism, ensuring a positive impact on our communities.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Section -->
+            <div class="glass-card p-8">
+                <h2 class="text-4xl font-display mb-8">Our Leadership</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="flex items-start gap-6">
+                        <div class="w-24 h-24 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
+                                 alt="John Anderson" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-display mb-2">John Anderson</h3>
+                            <p class="text-gray-300 mb-2">Founder & CEO</p>
+                            <p>With over 30 years of experience in the hospitality industry, John leads The Continental with a vision for excellence and innovation.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-6">
+                        <div class="w-24 h-24 rounded-full overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
+                                 alt="Sarah Chen" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-display mb-2">Sarah Chen</h3>
+                            <p class="text-gray-300 mb-2">Chief Operating Officer</p>
+                            <p>Sarah brings her expertise in luxury hospitality management to ensure seamless operations across all our properties.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="py-20 px-4 bg-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-display text-center mb-16">Awards & Recognition</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">🏆</div>
+                    <h3 class="text-xl font-display mb-2">World Luxury Hotel Awards</h3>
+                    <p class="text-gray-300">2023</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">🌟</div>
+                    <h3 class="text-xl font-display mb-2">Forbes Travel Guide</h3>
+                    <p class="text-gray-300">5-Star Rating</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">🌿</div>
+                    <h3 class="text-xl font-display mb-2">Green Hotel Award</h3>
+                    <p class="text-gray-300">2022</p>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <div class="text-4xl mb-4">🍽️</div>
+                    <h3 class="text-xl font-display mb-2">Michelin Stars</h3>
+                    <p class="text-gray-300">Multiple Properties</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <%- include('partials/footer') %>
+</body>
+</html>

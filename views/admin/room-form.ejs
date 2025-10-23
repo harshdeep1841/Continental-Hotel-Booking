@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><%= room._id ? 'Edit Room' : 'Create Room' %></title>
+    <link href="/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-4">
+        <h1><%= room._id ? 'Edit Room' : 'Create New Room' %></h1>
+        <% if (locals.error) { %>
+            <div class="alert alert-danger"><%= error %></div>
+        <% } %>
+        <form action="<%= room._id ? `/admin/rooms/edit/${room._id}` : '/admin/rooms/create' %>" method="POST">
+            <div class="mb-3">
+                <label for="hotel" class="form-label">Hotel</label>
+                <select class="form-control" id="hotel" name="hotel" required>
+                    <% hotels.forEach(function(hotel) { %>
+                        <option value="<%= hotel._id %>" <%= room.hotel && room.hotel.toString() === hotel._id.toString() ? 'selected' : '' %>>
+                            <%= hotel.name %>
+                        </option>
+                    <% }); %>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="type" class="form-label">Room Type</label>
+                <input type="text" class="form-control" id="type" name="type" value="<%= room.type || '' %>" required>
+            </div>
+            <div class="mb-3">
+                <label for="price" class="form-label">Price</label>
+                <input type="number" class="form-control" id="price" name="price" value="<%= room.price || '' %>" required>
+            </div>
+            <div class="mb-3">
+                <label for="available" class="form-label">Available</label>
+                <select class="form-control" id="available" name="available" required>
+                    <option value="true" <%= room.available === true ? 'selected' : '' %>>Yes</option>
+                    <option value="false" <%= room.available === false ? 'selected' : '' %>>No</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary"><%= room._id ? 'Update' : 'Create' %> Room</button>
+            <a href="/admin/rooms" class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+</body>
+</html>

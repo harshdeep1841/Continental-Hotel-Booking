@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('partials/head') %>
+    <title>The Continental - Contact Us</title>
+</head>
+<body class="min-h-screen bg-gray-950 font-body text-white">
+    <%- include('partials/navbar') %>
+
+    <!-- Hero Section -->
+    <section class="relative h-[40vh] flex items-center justify-center">
+        <div class="absolute inset-0 bg-gradient-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" 
+             alt="Contact Us" 
+             class="absolute inset-0 w-full h-full object-cover">
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-display mb-6">Contact Us</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto">We're here to help with your inquiries and reservations</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="glass-card p-8">
+                    <h2 class="text-3xl font-display mb-8">Send us a Message</h2>
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" class="glass-input w-full" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" class="glass-input w-full" required>
+                        </div>
+                        <div>
+                            <label for="subject" class="block mb-2">Subject</label>
+                            <select id="subject" name="subject" class="glass-input w-full" required>
+                                <option value="">Select a subject</option>
+                                <option value="reservation">Reservation Inquiry</option>
+                                <option value="dining">Dining Reservation</option>
+                                <option value="event">Event Planning</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2">Message</label>
+                            <textarea id="message" name="message" rows="6" class="glass-input w-full" required></textarea>
+                        </div>
+                        <button type="submit" class="glass-button-primary w-full">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div class="glass-card p-8">
+                        <h2 class="text-3xl font-display mb-6">Contact Information</h2>
+                        <div class="space-y-4">
+                            <div>
+                                <h3 class="text-xl font-display mb-2">Global Headquarters</h3>
+                                <p class="text-gray-300">123 Luxury Avenue</p>
+                                <p class="text-gray-300">New York, NY 10001</p>
+                                <p class="text-gray-300">United States</p>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-display mb-2">Phone</h3>
+                                <p class="text-gray-300">+1 (212) 555-1234</p>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-display mb-2">Email</h3>
+                                <p class="text-gray-300">info@thecontinental.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card p-8">
+                        <h2 class="text-3xl font-display mb-6">Hotel Locations</h2>
+                        <div class="space-y-4">
+                            <div>
+                                <h3 class="text-xl font-display mb-2">The Royal Heritage</h3>
+                                <p class="text-gray-300">Jaipur, Rajasthan, India</p>
+                                <p class="text-gray-300">+91 141 555 1234</p>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-display mb-2">Osaka Bayview Hotel</h3>
+                                <p class="text-gray-300">Osaka, Japan</p>
+                                <p class="text-gray-300">+81 6 5555 1234</p>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-display mb-2">Château Lumière</h3>
+                                <p class="text-gray-300">Paris, France</p>
+                                <p class="text-gray-300">+33 1 55 55 12 34</p>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-display mb-2">The Manhattan Loft</h3>
+                                <p class="text-gray-300">New York City, USA</p>
+                                <p class="text-gray-300">+1 (212) 555-5678</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <%- include('partials/footer') %>
+</body>
+</html>
